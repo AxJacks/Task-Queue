@@ -1,0 +1,4 @@
+# No external dependencies required
+# Uses Python standard library + SQLite
+
+# Python 3.8+ required
