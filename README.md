@@ -164,7 +164,7 @@ task-queue/
 
 ## Performance
 
-Benchmarked on MacBook Pro M1:
+Benchmarked on MacBook Air M3:
 - Throughput: 500-850 tasks/second (5-10 workers)
 - Latency: p50: 120ms, p99: 450ms
 - Reliability: 98-99% completion under simulated failures
@@ -184,7 +184,3 @@ Benchmarked on MacBook Pro M1:
 **Database locked errors?**
 - Reduce number of workers
 - Increase POLL_INTERVAL in config.py
-
-## License
-
-MIT License - See LICENSE file
